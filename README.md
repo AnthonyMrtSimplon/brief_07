@@ -22,6 +22,14 @@ uv pip install -r requirements.txt
 ```pyhton
 uv run python main.py
 ```
+## Hypothèses
+le choix fait pour les UAI en double : une seule ligne par UAI, 11 lignes enlevées
+
+## Les tables
+une partie "Les tables", qui décrit la nouvelle table
+
+## Notre KANDAN
+[Suivre ce lien](https://docs.google.com/spreadsheets/d/1XIqhNcjpzJrmwFb4LAf0Bm19RyZ_gmm3/edit?gid=1718080266#gid=1718080266)
 
 ## Resultats
 ### Contrôles de qualité des données

@@ -10,5 +10,3 @@ with open(sys.argv[1], encoding="utf-8") as f:
 
 print(pd.read_sql(requete, con))
 con.close()
-
-print("lala")

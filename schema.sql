@@ -3,6 +3,7 @@
 DROP TABLE IF EXISTS ips_colleges;
 DROP TABLE IF EXISTS ips_lycees;
 DROP TABLE IF EXISTS etablissements;
+DROP TABLE IF EXISTS etablissements_prioritaires;
 
 CREATE TABLE etablissements (
     uai TEXT PRIMARY KEY,
@@ -33,4 +34,9 @@ CREATE TABLE ips_lycees (
     ips_national_legt REAL,
     ips_national_lpo REAL,
     ips_national_lp REAL
+);
+
+CREATE TABLE etablissements_prioritaires (
+    uai TEXT PRIMARY KEY REFERENCES etablissements (uai),
+    label TEXT
 );

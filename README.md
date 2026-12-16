@@ -23,10 +23,11 @@ uv pip install -r requirements.txt
 uv run python main.py
 ```
 ## Hypothèses
-le choix fait pour les UAI en double : une seule ligne par UAI, 11 lignes enlevées
+Une ligne par UAI : on garde la première ligne de chaque établissement
 
 ## Les tables
-une partie "Les tables", qui décrit la nouvelle table
+La table etablissements_prioritaires a seulement 2 colonne, un uai unique et un label correspondant à REP ou REP+
+On va l'alimenter avec l'IPS pour definir notre seuil.
 
 ## Notre KANDAN
 [Suivre ce lien](https://docs.google.com/spreadsheets/d/1XIqhNcjpzJrmwFb4LAf0Bm19RyZ_gmm3/edit?gid=1718080266#gid=1718080266)

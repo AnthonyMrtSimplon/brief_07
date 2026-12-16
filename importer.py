@@ -22,7 +22,19 @@ def importer(con):
     annuaire = annuaire.rename(columns={"identifiant_de_l_etablissement": "uai"})
     # Une ligne par UAI : on garde la première ligne de chaque établissement
     etablissements = annuaire.drop_duplicates("uai")
+    etablissements_prioritaires = etablissements[
+        (etablissements["appartenance_education_prioritaire"] == "REP")
+        | (etablissements["appartenance_education_prioritaire"] == "REP+")
+    ]
+    etablissements_prioritaires = etablissements_prioritaires[
+        ["uai", "appartenance_education_prioritaire"]
+    ]
+
+    etablissements_prioritaires = etablissements_prioritaires.rename(
+        columns={"appartenance_education_prioritaire": "label"}
+    )
     remplir(etablissements, "etablissements", con)
+    remplir(etablissements_prioritaires, "etablissements_prioritaires", con)
 
     for nom, fichier in FICHIERS.items():
         table = pd.read_csv(fichier, dtype={"code_insee_de_la_commune": str})

@@ -1,0 +1,4 @@
+-- Responsable : Anthony
+-- Objectif : Calculer l'indicateur 2
+-- Tables : 
+-- Colonnes :

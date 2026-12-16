@@ -22,6 +22,35 @@ def importer(con):
     annuaire = annuaire.rename(columns={"identifiant_de_l_etablissement": "uai"})
     # Une ligne par UAI : on garde la première ligne de chaque établissement
     etablissements = annuaire.drop_duplicates("uai")
+
+    # une colonne education_prioritaire, sans valeur vide
+    etablissements["education_prioritaire"] = etablissements[
+        "appartenance_education_prioritaire"
+    ].fillna("hors éducation prioritaire")
+
+    # une colonne statut, à partir de statut_public_prive,
+    # en minuscules et sans valeur vide
+    etablissements["statut"] = (
+        etablissements["statut_public_prive"].str.lower().fillna("non renseigné")
+    )
+
+    # la colonne type_etablissement,
+    # avec "École" au lieu de "Ecole" et sans valeur vide
+    etablissements["type_etablissement"] = (
+        etablissements["type_etablissement"]
+        .str.replace("Ecole", "École")
+        .fillna("non renseigné")
+    )
+
+    # la colonne nom_commune, avec "Écully" au lieu de "Ecully"
+    # et un seul espace entre les mots
+
+    etablissements["nom_commune"] = (
+        etablissements["nom_commune"]
+        .str.replace("Ecully", "Écully")
+        .replace(r"\s+", " ", regex=True)
+    )
+
     remplir(etablissements, "etablissements", con)
 
     for nom, fichier in FICHIERS.items():

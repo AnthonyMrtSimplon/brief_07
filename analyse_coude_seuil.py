@@ -14,7 +14,7 @@ WHERE c.ips <= :seuil
 
 seuils = []
 nb_colleges = []
-for seuil in range(90, 100):
+for seuil in range(60, 160):
     resultat = pd.read_sql(requete, con, params={"seuil": seuil})
     seuils.append(seuil)
     nb_colleges.append(resultat["nb_colleges"].iloc[0])
@@ -25,8 +25,8 @@ con.close()
 coude = pd.DataFrame({"seuil": seuils, "nb_colleges": nb_colleges})
 print(coude)
 
-plt.plot(coude["seuil"], coude["nb_colleges"], marker="o")
-plt.axvline(93, color="black", label="IPS max EP (92,6)")
+plt.plot(coude["seuil"], coude["nb_colleges"])
+plt.axvline(92.6, color="black", label="IPS max EP (92.6)")
 plt.xlabel("Seuil d'IPS")
 plt.ylabel("Nombre de collèges sous le seuil")
 plt.title("Analyse du coude : nombre de collèges selon le seuil")

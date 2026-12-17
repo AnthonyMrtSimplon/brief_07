@@ -1,5 +1,6 @@
 import sqlite3
 
+import matplotlib.pyplot as plt
 import pandas as pd
 
 con = sqlite3.connect("etablissements.db")
@@ -21,15 +22,14 @@ for seuil in range(90, 100):
 print(resultat["nb_colleges"][0])
 con.close()
 
-# coude = pd.DataFrame({"seuil": seuils, "nb_colleges": nb_colleges})
-# coude["ajout"] = coude["nb_colleges"].diff()  # ≈ f'(a)
-# print(coude)
+coude = pd.DataFrame({"seuil": seuils, "nb_colleges": nb_colleges})
+print(coude)
 
-# plt.plot(coude["seuil"], coude["nb_colleges"], marker="o")
-# plt.axvline(92.6, color="red", linestyle="--", label="IPS max EP (92,6)")
-# plt.xlabel("Seuil d'IPS")
-# plt.ylabel("Nombre de collèges hors EP sous le seuil")
-# plt.title("Analyse du coude : nombre de collèges selon le seuil")
-# plt.legend()
-# plt.savefig("figures/coude_seuil.png", bbox_inches="tight")
-# plt.show()
+plt.plot(coude["seuil"], coude["nb_colleges"], marker="o")
+plt.axvline(93, color="black", label="IPS max EP (92,6)")
+plt.xlabel("Seuil d'IPS")
+plt.ylabel("Nombre de collèges hors EP sous le seuil")
+plt.title("Analyse du coude : nombre de collèges selon le seuil")
+plt.legend()
+plt.savefig("figures/coude_seuil.png")
+plt.show()

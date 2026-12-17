@@ -1,16 +1,12 @@
+import sqlite3
+
 import matplotlib.pyplot as plt
 import pandas as pd
 
-ips_colleges = pd.read_csv("data/ips-colleges-rhone.csv")
-annuaire = pd.read_csv("data/annuaire-rhone.csv")
-annuaire = annuaire.rename(columns={"identifiant_de_l_etablissement": "uai"})
-# Une ligne par UAI : on garde la première ligne de chaque établissement
-etablissements = annuaire.drop_duplicates("uai")
-# une colonne education_prioritaire, sans valeur vide
-etablissements["education_prioritaire"] = etablissements[
-    "appartenance_education_prioritaire"
-].fillna("hors éducation prioritaire")
-print(etablissements.columns.tolist())
+con = sqlite3.connect("etablissements.db")
+
+ips_colleges = pd.read_sql("SELECT * FROM ips_colleges", con)
+etablissements = pd.read_sql("SELECT * FROM etablissements", con)
 
 merge_college_ips = pd.merge(etablissements, ips_colleges, on="uai")
 merge_simplifie = merge_college_ips[["uai", "education_prioritaire", "ips"]]

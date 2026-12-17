@@ -15,7 +15,9 @@ CREATE TABLE etablissements (
     appartenance_education_prioritaire TEXT,
     date_ouverture TEXT,
     education_prioritaire TEXT,
-    statut TEXT
+    statut TEXT,
+    latitude REAL,
+    longitude REAL
 );
 
 CREATE TABLE ips_colleges (

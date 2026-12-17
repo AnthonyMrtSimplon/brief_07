@@ -8,5 +8,5 @@ con = sqlite3.connect("etablissements.db")
 with open(sys.argv[1], encoding="utf-8") as f:
     requete = f.read()
 
-print(pd.read_sql(requete, con))
+print(pd.read_sql(requete, con).to_markdown(index=False))
 con.close()

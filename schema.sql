@@ -5,7 +5,6 @@ DROP TABLE IF EXISTS ips_lycees;
 DROP TABLE IF EXISTS etablissements_prioritaires;
 DROP TABLE IF EXISTS etablissements;
 
-
 CREATE TABLE etablissements (
     uai TEXT PRIMARY KEY,
     nom_etablissement TEXT,

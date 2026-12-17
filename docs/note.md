@@ -25,9 +25,9 @@ Quels collèges du Rhône présentent un indice de position sociale (IPS) compar
 - Définition d'un seuil de référence à partir de l'IPS des établissements REP et REP+.
 - Identification des collèges hors éducation prioritaire dont l'IPS est inférieur ou égal au seuil retenu.
 
-**Seuil retenu : IPS ≤ 93**
+**Seuil retenu : IPS ≤ 95.5**
 
-Un collège est identifié si son IPS est inférieur ou égal à 93 et qu'il ne relève ni du REP ni du REP+.
+Un collège est identifié si son IPS est inférieur ou égal à 95.5 et qu'il ne relève ni du REP ni du REP+.
 
 ## 4. QUALITÉ DES DONNÉES
 
@@ -52,16 +52,22 @@ Présenter 2 à 3 constats chiffrés, avec pour chacun :
 
 *Graphique de répartition des IPS.*
 
-### Collèges identifiés (IPS ≤ 93)
+### Collèges identifiés (IPS ≤ 95.5)
 
-| Établissement | Commune | IPS |
-|---|---|---:|
-| Paul Vallon | Givors | 79,6 |
-| Frédéric Mistral | Feyzin | 89,0 |
-| Boris Vian | Saint-Priest | 89,2 |
-| Gérard Philipe | Saint-Priest | 90,3 |
-| La Platière | Thizy-les-Bourgs | 90,5 |
-| Simone Veil | Saint-Priest | 92,1 |
+| nom_etablissement        | nom_commune      |   ips |
+|:-------------------------|:-----------------|------:|
+| Collège Paul Vallon      | Givors           |  79.6 |
+| Collège Frédéric Mistral | Feyzin           |  89   |
+| Collège Boris Vian       | Saint-Priest     |  89.2 |
+| Collège Gérard Philipe   | Saint-Priest     |  90.3 |
+| Collège La Platière      | Thizy-les-Bourgs |  90.5 |
+| Collège Simone Veil      | Saint-Priest     |  92.1 |
+| Collège les Battières    | Lyon             |  93.3 |
+| Collège Jean Macé        | Villeurbanne     |  93.3 |
+| Collège Laurent Mourguet | Écully           |  93.3 |
+| Collège Sainte-Marie     | Cours            |  94.3 |
+| Collège Louis Jouvet     | Villeurbanne     |  94.5 |
+| Collège Maurice Utrillo  | Limas            |  94.7 |
 
 ## 6. CONCLUSION ET RECOMMANDATIONS
 

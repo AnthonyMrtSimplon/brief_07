@@ -38,7 +38,7 @@ plt.hist(
 plt.xlabel("IPS")
 plt.ylabel("Nombre de collèges")
 plt.title("Répartition de l'IPS des collèges")
-plt.axvline(93, color="black", label="seuil")
+plt.axvline(95.5, color="black", label="Seuil (95,5)")
 plt.legend()
 plt.savefig("figures/repartition_ips.png", bbox_inches="tight")
 plt.close()

@@ -36,6 +36,9 @@ On va l'alimenter avec l'IPS pour definir notre seuil.
 ### Contrôles de qualité des données
 - Clé : 238 lignes et 238 UAI distincts dans `etablissements_prioritaires`, donc pas de doublon.
 - Orphelines : 0 UAI de `etablissements_prioritaires` absent de `etablissements`.
+- **11 codes UAI en doublon** dans l'annuaire.
+- **59 collèges sans IPS**.
+- Vérification des correspondances entre les fichiers et des valeurs manquantes.
 
 ### Indicateur 1 : seuil d'IPS de l'éducation prioritaire
 |   ips_max_ep |
@@ -56,6 +59,13 @@ On va l'alimenter avec l'IPS pour definir notre seuil.
 | Collège Gérard Philipe   | Saint-Priest     |  90.3 |
 | Collège La Platière      | Thizy-les-Bourgs |  90.5 |
 | Collège Simone Veil      | Saint-Priest     |  92.1 |
+| Collège les Battières    | Lyon             |  93.3 |
+| Collège Jean Macé        | Villeurbanne     |  93.3 |
+| Collège Laurent Mourguet | Écully           |  93.3 |
+| Collège Sainte-Marie     | Cours            |  94.3 |
+| Collège Louis Jouvet     | Villeurbanne     |  94.5 |
+| Collège Maurice Utrillo  | Limas            |  94.7 |
+
 
 ### Analyses complémentaires
 

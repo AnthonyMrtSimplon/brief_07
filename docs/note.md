@@ -73,4 +73,4 @@ Présenter 2 à 3 constats chiffrés, avec pour chacun :
 
 **Réponse au besoin**
 
-Six collèges hors éducation prioritaire présentent un IPS inférieur ou égal au seuil de 93 et constituent des établissements à examiner en priorité.
+Six collèges hors éducation prioritaire présentent un IPS inférieur ou égal au seuil de 95.5 et constituent des établissements à examiner en priorité.
